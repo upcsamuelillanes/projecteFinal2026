@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Illanes_Hidalgo\\x64\\Debug\\main.obj",
+            "outputs": [
+                "Illanes_Hidalgo\\x64\\Debug\\main.cpp.obj.dt.module.json",
+                "Illanes_Hidalgo\\x64\\Debug\\main.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
